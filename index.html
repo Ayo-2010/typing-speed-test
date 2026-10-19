@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TypeDash — Typing Test</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="app">
+  <header class="app-head">
+    <h1>TypeDash</h1>
+    <p>How fast can you type?</p>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><span class="stat-label">WPM</span><span class="stat-value" id="wpm">0</span></div>
+    <div class="stat"><span class="stat-label">Accuracy</span><span class="stat-value" id="accuracy">100%</span></div>
+    <div class="stat"><span class="stat-label">Time</span><span class="stat-value" id="timer">60</span></div>
+    <div class="stat"><span class="stat-label">Errors</span><span class="stat-value" id="errors">0</span></div>
+  </div>
+
+  <div class="text-area" id="testArea">
+    <div class="text-display" id="textDisplay"></div>
+  </div>
+
+  <textarea class="type-input" id="typeInput" placeholder="Click here and start typing…" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
+
+  <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+
+  <div class="actions">
+    <button class="btn ghost" id="restartBtn">Restart</button>
+    <button class="btn ghost" id="nextBtn">New text</button>
+    <label class="duration">
+      <select id="durationSelect">
+        <option value="15">15s</option>
+        <option value="30">30s</option>
+        <option value="60" selected>60s</option>
+        <option value="120">120s</option>
+      </select>
+    </label>
+  </div>
+
+  <p class="hint">Press <kbd>Tab</kbd> to restart quickly. Your WPM updates live.</p>
+</div>
+
+<div class="results" id="results" hidden>
+  <div class="results-card">
+    <div class="results-emoji" id="resultsEmoji">🚀</div>
+    <h2 id="resultsTitle">Nice typing!</h2>
+    <div class="results-grid">
+      <div><span>WPM</span><strong id="finalWpm">0</strong></div>
+      <div><span>Accuracy</span><strong id="finalAccuracy">0%</strong></div>
+      <div><span>Characters</span><strong id="finalChars">0</strong></div>
+      <div><span>Errors</span><strong id="finalErrors">0</strong></div>
+    </div>
+    <p class="results-best" id="resultsBest"></p>
+    <button class="btn primary" id="tryAgainBtn">Try again</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
