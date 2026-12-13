@@ -2,6 +2,14 @@
 
 A typing test that measures speed and accuracy.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Live WPM, accuracy and error counts
